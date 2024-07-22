@@ -7,4 +7,4 @@ the multiplayer is based on P2P (peer-to-peer) which means players send the data
 # how to connect to someone
 
 after someone hosts a server (by clicking on the host button)
-they need to hover over the top-left text of random letter & numbers, this will copy the P2P ID to clipboard!! the other player(s) who want to join the host need to enter the server id into the text input and then press the join button. this will connect the clients to the host..
+they need to hover over the top-left text of random letter & numbers, this will copy the P2P ID to clipboard!! (doesn't work on the web build) the other player(s) who want to join the host need to enter the server id into the text input and then press the join button. this will connect the clients to the host..
