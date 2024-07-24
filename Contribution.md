@@ -6,7 +6,7 @@ you can ```git clone https://github.com/Kravataf/tux3d``` and then make PRs i gu
 
 # issues
 
-you can also just make issues if you find a bug or just dont want to make pull requests..
+you can also just make issues if you find a bug
 
 # how to become contributor
 
