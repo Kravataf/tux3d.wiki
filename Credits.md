@@ -13,3 +13,5 @@ This page will just be a list of all the assets used in the game that weren't ma
 [Palm Tree](https://opengameart.org/content/palm-tree-0) by Ouren on OpenGameArt.org
 
 [Tree](https://opengameart.org/content/tree-18) by TMPxyz on OpenGameArt.org
+
+[Animated water texture 128px](https://opengameart.org/content/animated-water-texture-128px) by YCbCr on OpenGameArt.org
