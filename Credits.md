@@ -17,3 +17,5 @@ This page will just be a list of all the assets used in the game that weren't ma
 [Animated water texture 128px](https://opengameart.org/content/animated-water-texture-128px) by YCbCr on OpenGameArt.org
 
 [SuperTux font](https://github.com/SuperTux/supertux/blob/master/data/fonts/SuperTux-Medium.ttf)
+
+[Arid ground textures](https://opengameart.org/content/arid-ground-textures) by pansapiens on OpenGameArt.org
