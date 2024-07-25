@@ -12,3 +12,7 @@ they need to hover over the top-left text of random letter & numbers, this will 
 # social
 
 there's chat but it's currently work in progress (only showing the last message sent) and you can also set your username!!
+
+# other
+
+idk.
